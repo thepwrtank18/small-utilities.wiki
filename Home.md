@@ -2,7 +2,7 @@
 Welcome to the wiki. This will be the index.
 
 ## Utilities
-Clear Icon Cache (coming soon)
+[Clear Icon Cache](https://github.com/thepwrtank18/small-utilities/wiki/Clear-Icon-Cache)
 
 ## Building
 To build, simply save and run it.
