@@ -8,4 +8,4 @@ Simply run as administrator (it should by default, but if you get a permission e
 After that, let it do it's thing.
 
 ## How does it work?
-You can see the source code [here](https://github.com/thepwrtank18/small-utilities/blob/master/Clear%20Icon%20Cache.bat).
+You can see the source code [here](https://github.com/thepwrtank18/small-utilities/blob/master/Clear%20Icon%20Cache/Clear%20Icon%20Cache.bat).
